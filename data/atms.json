@@ -1,0 +1,4954 @@
+[
+  {
+    "id": 1,
+    "osmId": "node/1427977292",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.376445,
+    "lng": 49.977792
+  },
+  {
+    "id": 2,
+    "osmId": "node/1430744724",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.407097,
+    "lng": 49.942096,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 3,
+    "osmId": "node/1652501657",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.324806,
+    "lng": 49.780331
+  },
+  {
+    "id": 4,
+    "osmId": "node/1657490560",
+    "name": "PAŞA Bank ATM",
+    "bank": "PAŞA Bank",
+    "lat": 40.376173,
+    "lng": 49.861302,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 5,
+    "osmId": "node/1808978625",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.431619,
+    "lng": 49.800874,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 6,
+    "osmId": "node/1809770818",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.386231,
+    "lng": 49.956985,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 7,
+    "osmId": "node/1809770822",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.388262,
+    "lng": 49.840668
+  },
+  {
+    "id": 8,
+    "osmId": "node/1809770823",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.397749,
+    "lng": 49.838568
+  },
+  {
+    "id": 9,
+    "osmId": "node/1809770825",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.37006,
+    "lng": 49.834177,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 10,
+    "osmId": "node/1809770826",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.376792,
+    "lng": 49.848865,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 11,
+    "osmId": "node/1809770827",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.394992,
+    "lng": 49.840526,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 12,
+    "osmId": "node/1809770829",
+    "name": "Bank of Baku",
+    "bank": "Bank of Baku",
+    "lat": 40.407741,
+    "lng": 49.867812,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 13,
+    "osmId": "node/1809770831",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.411143,
+    "lng": 49.847642,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 14,
+    "osmId": "node/1809770835",
+    "name": "Bankomat",
+    "bank": "Bankomat",
+    "lat": 40.396752,
+    "lng": 49.87898
+  },
+  {
+    "id": 15,
+    "osmId": "node/1809770841",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.380106,
+    "lng": 49.80949
+  },
+  {
+    "id": 16,
+    "osmId": "node/1809770849",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.400862,
+    "lng": 49.872474
+  },
+  {
+    "id": 17,
+    "osmId": "node/1809770854",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.404706,
+    "lng": 49.94771
+  },
+  {
+    "id": 18,
+    "osmId": "node/1809770857",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.419632,
+    "lng": 49.925415
+  },
+  {
+    "id": 19,
+    "osmId": "node/1809770858",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.459114,
+    "lng": 49.841692
+  },
+  {
+    "id": 20,
+    "osmId": "node/1809770876",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.377368,
+    "lng": 49.811765
+  },
+  {
+    "id": 21,
+    "osmId": "node/1809770895",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.375656,
+    "lng": 49.81604
+  },
+  {
+    "id": 22,
+    "osmId": "node/1809770908",
+    "name": "Azərbaycan Sənaye Bankı ATM",
+    "bank": "Azərbaycan Sənaye Bankı",
+    "lat": 40.393038,
+    "lng": 49.858494,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 23,
+    "osmId": "node/1809770910",
+    "name": "Azərbaycan Sənaye Bankı ATM",
+    "bank": "Azərbaycan Sənaye Bankı",
+    "lat": 40.420464,
+    "lng": 49.854476,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 24,
+    "osmId": "node/1809770924",
+    "name": "AFB Bank ATM",
+    "bank": "AFB Bank",
+    "lat": 40.374646,
+    "lng": 49.820521
+  },
+  {
+    "id": 25,
+    "osmId": "node/1809770929",
+    "name": "AFB Bank ATM",
+    "bank": "AFB Bank",
+    "lat": 40.378318,
+    "lng": 49.819616
+  },
+  {
+    "id": 26,
+    "osmId": "node/1809770933",
+    "name": "AFB Bank ATM",
+    "bank": "AFB Bank",
+    "lat": 40.379044,
+    "lng": 49.843919
+  },
+  {
+    "id": 27,
+    "osmId": "node/1809770934",
+    "name": "AFB Bank ATM",
+    "bank": "AFB Bank",
+    "lat": 40.379799,
+    "lng": 49.848491
+  },
+  {
+    "id": 28,
+    "osmId": "node/1809770952",
+    "name": "AFB Bank ATM",
+    "bank": "AFB Bank",
+    "lat": 40.400204,
+    "lng": 49.876739
+  },
+  {
+    "id": 29,
+    "osmId": "node/1809770971",
+    "name": "Bank Avrasiya ATM",
+    "bank": "Bank Avrasiya",
+    "lat": 40.390886,
+    "lng": 49.841885,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 30,
+    "osmId": "node/1809770975",
+    "name": "Bank Avrasiya ATM",
+    "bank": "Bank Avrasiya",
+    "lat": 40.427976,
+    "lng": 49.87271,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 31,
+    "osmId": "node/1809770985",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.36769,
+    "lng": 49.831329
+  },
+  {
+    "id": 32,
+    "osmId": "node/1809770994",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.373359,
+    "lng": 49.842508
+  },
+  {
+    "id": 33,
+    "osmId": "node/1809770998",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.375124,
+    "lng": 49.815531
+  },
+  {
+    "id": 34,
+    "osmId": "node/1809771002",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.375811,
+    "lng": 49.852889
+  },
+  {
+    "id": 35,
+    "osmId": "node/1809771011",
+    "name": "Azərbaycan Sənaye Bankı ATM",
+    "bank": "Azərbaycan Sənaye Bankı",
+    "lat": 40.378161,
+    "lng": 49.815761,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 36,
+    "osmId": "node/1809771013",
+    "name": "Bank BTB ATM",
+    "bank": "Bank BTB",
+    "lat": 40.391104,
+    "lng": 49.842174,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 37,
+    "osmId": "node/1809771017",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.394248,
+    "lng": 49.834698
+  },
+  {
+    "id": 38,
+    "osmId": "node/1809771035",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.405605,
+    "lng": 49.866235
+  },
+  {
+    "id": 39,
+    "osmId": "node/1809771038",
+    "name": "Expressbank ATM",
+    "bank": "Expressbank",
+    "lat": 40.41749,
+    "lng": 49.844912,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 40,
+    "osmId": "node/1809771041",
+    "name": "AccessBank ATM",
+    "bank": "AccessBank",
+    "lat": 40.370817,
+    "lng": 49.812725,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 41,
+    "osmId": "node/1809771045",
+    "name": "AccessBank ATM",
+    "bank": "AccessBank",
+    "lat": 40.377233,
+    "lng": 49.842369,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 42,
+    "osmId": "node/1809771049",
+    "name": "AccessBank ATM",
+    "bank": "AccessBank",
+    "lat": 40.394749,
+    "lng": 49.950552,
+    "opening_hours": "Mo-Fr 09:00-18:00",
+    "is24h": false
+  },
+  {
+    "id": 43,
+    "osmId": "node/1809771050",
+    "name": "AccessBank ATM",
+    "bank": "AccessBank",
+    "lat": 40.395988,
+    "lng": 49.952887,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 44,
+    "osmId": "node/1809771068",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.384568,
+    "lng": 49.810515
+  },
+  {
+    "id": 45,
+    "osmId": "node/1809771069",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.337978,
+    "lng": 49.806615
+  },
+  {
+    "id": 46,
+    "osmId": "node/1809771071",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.379267,
+    "lng": 49.857756
+  },
+  {
+    "id": 47,
+    "osmId": "node/1809771072",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.406654,
+    "lng": 49.94521
+  },
+  {
+    "id": 48,
+    "osmId": "node/1809771074",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.410253,
+    "lng": 49.86593
+  },
+  {
+    "id": 49,
+    "osmId": "node/1809771088",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.384847,
+    "lng": 49.850778
+  },
+  {
+    "id": 50,
+    "osmId": "node/1809771094",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.386039,
+    "lng": 49.954206,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 51,
+    "osmId": "node/1809771096",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.34824,
+    "lng": 49.961278,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 52,
+    "osmId": "node/1809771099",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.370721,
+    "lng": 49.84445,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 53,
+    "osmId": "node/1809771101",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.373703,
+    "lng": 49.849364,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 54,
+    "osmId": "node/1809771102",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.375153,
+    "lng": 49.815531,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 55,
+    "osmId": "node/1809771103",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.376308,
+    "lng": 49.978097,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 56,
+    "osmId": "node/1809771104",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.377564,
+    "lng": 49.855303,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 57,
+    "osmId": "node/1809771105",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.379263,
+    "lng": 49.844868,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 58,
+    "osmId": "node/1809771109",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.37981,
+    "lng": 49.848484,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 59,
+    "osmId": "node/1809771110",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.381084,
+    "lng": 49.954552,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 60,
+    "osmId": "node/1809771111",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.381279,
+    "lng": 49.84666,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 61,
+    "osmId": "node/1809771112",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.384491,
+    "lng": 49.956722,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 62,
+    "osmId": "node/1809771113",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.388724,
+    "lng": 49.836043,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 63,
+    "osmId": "node/1809771114",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.39131,
+    "lng": 49.802176,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 64,
+    "osmId": "node/1809771115",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.39732,
+    "lng": 49.946069,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 65,
+    "osmId": "node/1809771117",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.398705,
+    "lng": 49.800092,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 66,
+    "osmId": "node/1809771118",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.399992,
+    "lng": 49.866425,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 67,
+    "osmId": "node/1809771119",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.401052,
+    "lng": 49.849308,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 68,
+    "osmId": "node/1809771120",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.410655,
+    "lng": 49.813783,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 69,
+    "osmId": "node/1809771121",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.411744,
+    "lng": 49.942576,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 70,
+    "osmId": "node/1809771122",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.416878,
+    "lng": 49.83547,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 71,
+    "osmId": "node/1809771123",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.417709,
+    "lng": 49.83925,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 72,
+    "osmId": "node/1809771124",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.417882,
+    "lng": 49.934516,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 73,
+    "osmId": "node/1809771125",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.421789,
+    "lng": 50.001328,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 74,
+    "osmId": "node/1809771127",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.432586,
+    "lng": 49.96055,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 75,
+    "osmId": "node/1809771128",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.437076,
+    "lng": 49.802012,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 76,
+    "osmId": "node/1809771130",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.442834,
+    "lng": 49.942768,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 77,
+    "osmId": "node/1809771131",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.447003,
+    "lng": 49.774565,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 78,
+    "osmId": "node/1809771132",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.449775,
+    "lng": 50.087585,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 79,
+    "osmId": "node/1809771133",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.454858,
+    "lng": 49.745284,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 80,
+    "osmId": "node/1809771135",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.465947,
+    "lng": 49.828046,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 81,
+    "osmId": "node/1809771138",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.496605,
+    "lng": 49.855936,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 82,
+    "osmId": "node/1809771148",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.405511,
+    "lng": 49.948665
+  },
+  {
+    "id": 83,
+    "osmId": "node/1809771149",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.370766,
+    "lng": 49.846795
+  },
+  {
+    "id": 84,
+    "osmId": "node/1809771150",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.378954,
+    "lng": 49.857904
+  },
+  {
+    "id": 85,
+    "osmId": "node/1809771151",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.379759,
+    "lng": 49.843179
+  },
+  {
+    "id": 86,
+    "osmId": "node/1809771153",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.397994,
+    "lng": 49.874352
+  },
+  {
+    "id": 87,
+    "osmId": "node/1809771155",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.32098,
+    "lng": 49.737923,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 88,
+    "osmId": "node/1809771157",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.326672,
+    "lng": 49.726488,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 89,
+    "osmId": "node/1809771160",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.341856,
+    "lng": 49.83933,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 90,
+    "osmId": "node/1809771162",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.355638,
+    "lng": 49.953122,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 91,
+    "osmId": "node/1809771164",
+    "name": "Həzi Aslanov heykəli",
+    "bank": "ABB",
+    "lat": 40.361397,
+    "lng": 49.824424,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 92,
+    "osmId": "node/1809771165",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.364022,
+    "lng": 49.819078,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 93,
+    "osmId": "node/1809771168",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.369019,
+    "lng": 49.840089,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 94,
+    "osmId": "node/1809771169",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.371038,
+    "lng": 49.834226,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 95,
+    "osmId": "node/1809771170",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.371014,
+    "lng": 49.844334,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 96,
+    "osmId": "node/1809771171",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.371544,
+    "lng": 49.836786,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 97,
+    "osmId": "node/1809771172",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.37219,
+    "lng": 49.836624,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 98,
+    "osmId": "node/1809771173",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.372379,
+    "lng": 49.809517,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 99,
+    "osmId": "node/1809771174",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.374,
+    "lng": 49.846245,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 100,
+    "osmId": "node/1809771175",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.374146,
+    "lng": 49.813793,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 101,
+    "osmId": "node/1809771176",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.374757,
+    "lng": 49.841328,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 102,
+    "osmId": "node/1809771177",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.374814,
+    "lng": 49.805395,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 103,
+    "osmId": "node/1809771178",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.37477,
+    "lng": 49.843075,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 104,
+    "osmId": "node/1809771179",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.374842,
+    "lng": 49.96118,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 105,
+    "osmId": "node/1809771181",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.376289,
+    "lng": 49.819829,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 106,
+    "osmId": "node/1809771182",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.376494,
+    "lng": 49.910889,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 107,
+    "osmId": "node/1809771184",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.378015,
+    "lng": 49.865625,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 108,
+    "osmId": "node/1809771185",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.37832,
+    "lng": 49.838297,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 109,
+    "osmId": "node/1809771186",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.379011,
+    "lng": 49.843828,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 110,
+    "osmId": "node/1809771187",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.37917,
+    "lng": 49.857297,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 111,
+    "osmId": "node/1809771188",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.38313,
+    "lng": 49.875714,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 112,
+    "osmId": "node/1809771189",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.385279,
+    "lng": 49.810424,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 113,
+    "osmId": "node/1809771191",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.388703,
+    "lng": 49.80772,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 114,
+    "osmId": "node/1809771192",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.389507,
+    "lng": 49.850296,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 115,
+    "osmId": "node/1809771193",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.390211,
+    "lng": 49.842959,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 116,
+    "osmId": "node/1809771195",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.39158,
+    "lng": 49.951079,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 117,
+    "osmId": "node/1809771196",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.392273,
+    "lng": 49.857549,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 118,
+    "osmId": "node/1809771197",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.392325,
+    "lng": 49.91173,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 119,
+    "osmId": "node/1809771198",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.392311,
+    "lng": 49.971496,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 120,
+    "osmId": "node/1809771200",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.394117,
+    "lng": 49.806889,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 121,
+    "osmId": "node/1809771201",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.394836,
+    "lng": 49.950092,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 122,
+    "osmId": "node/1809771202",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.397465,
+    "lng": 49.796817,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 123,
+    "osmId": "node/1809771203",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.3977,
+    "lng": 49.955215,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 124,
+    "osmId": "node/1809771204",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.398611,
+    "lng": 49.976367,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 125,
+    "osmId": "node/1809771205",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.39923,
+    "lng": 49.876473,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 126,
+    "osmId": "node/1809771206",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.399322,
+    "lng": 49.855421,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 127,
+    "osmId": "node/1809771207",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.400129,
+    "lng": 49.880652,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 128,
+    "osmId": "node/1809771208",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.400372,
+    "lng": 49.801078,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 129,
+    "osmId": "node/1809771209",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.400915,
+    "lng": 49.85858,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 130,
+    "osmId": "node/1809771210",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.400927,
+    "lng": 49.814045,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 131,
+    "osmId": "node/1809771211",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.400888,
+    "lng": 49.805443,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 132,
+    "osmId": "node/1809771212",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.401136,
+    "lng": 49.95066,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 133,
+    "osmId": "node/1809771213",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.401328,
+    "lng": 49.842927,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 134,
+    "osmId": "node/1809771214",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.401519,
+    "lng": 49.869102,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 135,
+    "osmId": "node/1809771215",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.403043,
+    "lng": 49.940345,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 136,
+    "osmId": "node/1809771216",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.403223,
+    "lng": 49.854142,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 137,
+    "osmId": "node/1809771217",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.403669,
+    "lng": 49.803105,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 138,
+    "osmId": "node/1809771218",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.403965,
+    "lng": 49.90057,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 139,
+    "osmId": "node/1809771219",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.40719,
+    "lng": 49.941423,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 140,
+    "osmId": "node/1809771220",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.407296,
+    "lng": 49.935812,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 141,
+    "osmId": "node/1809771222",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.41158,
+    "lng": 49.945328,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 142,
+    "osmId": "node/1809771223",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.413672,
+    "lng": 49.952077,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 143,
+    "osmId": "node/1809771224",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.413668,
+    "lng": 49.950156,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 144,
+    "osmId": "node/1809771225",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.416927,
+    "lng": 49.860416,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 145,
+    "osmId": "node/1809771226",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.416635,
+    "lng": 49.936128,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 146,
+    "osmId": "node/1809771227",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.418005,
+    "lng": 49.962264,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 147,
+    "osmId": "node/1809771228",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.41871,
+    "lng": 49.93799,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 148,
+    "osmId": "node/1809771229",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.420351,
+    "lng": 49.999443,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 149,
+    "osmId": "node/1809771230",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.422065,
+    "lng": 50.005056,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 150,
+    "osmId": "node/1809771231",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.428252,
+    "lng": 49.940623,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 151,
+    "osmId": "node/1809771232",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.430245,
+    "lng": 49.986927,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 152,
+    "osmId": "node/1809771234",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.431888,
+    "lng": 49.804376,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 153,
+    "osmId": "node/1809771236",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.43702,
+    "lng": 49.802015,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 154,
+    "osmId": "node/1809771237",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.442082,
+    "lng": 49.977147,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 155,
+    "osmId": "node/1809771238",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.442998,
+    "lng": 49.942778,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 156,
+    "osmId": "node/1809771240",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.455728,
+    "lng": 49.741541,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 157,
+    "osmId": "node/1809771241",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.457489,
+    "lng": 49.982677,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 158,
+    "osmId": "node/1809771266",
+    "name": "Melli İran Bankı ATM",
+    "bank": "Melli İran Bankı",
+    "lat": 40.36874,
+    "lng": 49.810072,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 159,
+    "osmId": "node/1809771267",
+    "name": "Melli İran Bankı ATM",
+    "bank": "Melli İran Bankı",
+    "lat": 40.388111,
+    "lng": 49.802619,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 160,
+    "osmId": "node/1809771268",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.360631,
+    "lng": 50.076968
+  },
+  {
+    "id": 161,
+    "osmId": "node/1809771269",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.365797,
+    "lng": 49.816921
+  },
+  {
+    "id": 162,
+    "osmId": "node/1809771270",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.376865,
+    "lng": 49.853731
+  },
+  {
+    "id": 163,
+    "osmId": "node/1809771271",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.379489,
+    "lng": 49.841712
+  },
+  {
+    "id": 164,
+    "osmId": "node/1809771272",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.379972,
+    "lng": 49.856124
+  },
+  {
+    "id": 165,
+    "osmId": "node/1809771273",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.385876,
+    "lng": 49.803745
+  },
+  {
+    "id": 166,
+    "osmId": "node/1809771274",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.399991,
+    "lng": 49.875543
+  },
+  {
+    "id": 167,
+    "osmId": "node/1809771275",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.405463,
+    "lng": 49.869648
+  },
+  {
+    "id": 168,
+    "osmId": "node/1809771276",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.411629,
+    "lng": 49.940323
+  },
+  {
+    "id": 169,
+    "osmId": "node/1809771279",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.369166,
+    "lng": 49.823368,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 170,
+    "osmId": "node/1809771287",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.38622,
+    "lng": 49.959601,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 171,
+    "osmId": "node/1809771290",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.38002,
+    "lng": 49.804024
+  },
+  {
+    "id": 172,
+    "osmId": "node/1809771291",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.405323,
+    "lng": 49.837949
+  },
+  {
+    "id": 173,
+    "osmId": "node/1809771292",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.41776,
+    "lng": 49.935002
+  },
+  {
+    "id": 174,
+    "osmId": "node/1809771294",
+    "name": "PAŞA Bank ATM",
+    "bank": "PAŞA Bank",
+    "lat": 40.370899,
+    "lng": 49.839027,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 175,
+    "osmId": "node/1809771295",
+    "name": "PAŞA Bank ATM",
+    "bank": "PAŞA Bank",
+    "lat": 40.386979,
+    "lng": 49.829194,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 176,
+    "osmId": "node/1809771296",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.374283,
+    "lng": 49.846966,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 177,
+    "osmId": "node/1809771298",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.386199,
+    "lng": 49.803037,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 178,
+    "osmId": "node/1809771299",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.39457,
+    "lng": 49.840631,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 179,
+    "osmId": "node/1809771300",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.394709,
+    "lng": 49.834338,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 180,
+    "osmId": "node/1809771301",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.405113,
+    "lng": 49.813663,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 181,
+    "osmId": "node/1809771302",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.409934,
+    "lng": 49.943799,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 182,
+    "osmId": "node/1809771303",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.429921,
+    "lng": 49.849847,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 183,
+    "osmId": "node/1809771309",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.383567,
+    "lng": 49.806787
+  },
+  {
+    "id": 184,
+    "osmId": "node/1809771310",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.390182,
+    "lng": 49.841275
+  },
+  {
+    "id": 185,
+    "osmId": "node/1809771312",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.397472,
+    "lng": 49.87218
+  },
+  {
+    "id": 186,
+    "osmId": "node/1809771314",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.405457,
+    "lng": 49.836591
+  },
+  {
+    "id": 187,
+    "osmId": "node/1809771317",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.372591,
+    "lng": 49.840396,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 188,
+    "osmId": "node/1809771320",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.345029,
+    "lng": 49.838118
+  },
+  {
+    "id": 189,
+    "osmId": "node/1809771321",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.367613,
+    "lng": 49.830084
+  },
+  {
+    "id": 190,
+    "osmId": "node/1809771322",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.379934,
+    "lng": 49.857518
+  },
+  {
+    "id": 191,
+    "osmId": "node/1809771323",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.381968,
+    "lng": 49.803044
+  },
+  {
+    "id": 192,
+    "osmId": "node/1809771324",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.401503,
+    "lng": 49.844289
+  },
+  {
+    "id": 193,
+    "osmId": "node/1809771325",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.403337,
+    "lng": 49.836683
+  },
+  {
+    "id": 194,
+    "osmId": "node/1809771338",
+    "name": "TuranBank ATM",
+    "bank": "TuranBank",
+    "lat": 40.38009,
+    "lng": 49.815005,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 195,
+    "osmId": "node/1809771339",
+    "name": "TuranBank ATM",
+    "bank": "TuranBank",
+    "lat": 40.385645,
+    "lng": 49.811575,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 196,
+    "osmId": "node/1809771340",
+    "name": "TuranBank ATM",
+    "bank": "TuranBank",
+    "lat": 40.41192,
+    "lng": 49.943295,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 197,
+    "osmId": "node/1809771342",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.370271,
+    "lng": 49.836999,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 198,
+    "osmId": "node/1809771343",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.372508,
+    "lng": 49.84421,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 199,
+    "osmId": "node/1809771344",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.375496,
+    "lng": 49.844021,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 200,
+    "osmId": "node/1809771345",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.375697,
+    "lng": 49.85454,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 201,
+    "osmId": "node/1809771346",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.376755,
+    "lng": 49.820364,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 202,
+    "osmId": "node/1809771349",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.410666,
+    "lng": 49.942657,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 203,
+    "osmId": "node/1809771352",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.377877,
+    "lng": 49.839647
+  },
+  {
+    "id": 204,
+    "osmId": "node/1809771357",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.39556,
+    "lng": 49.876426
+  },
+  {
+    "id": 205,
+    "osmId": "node/1809771373",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.346401,
+    "lng": 49.838625,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 206,
+    "osmId": "node/1809771378",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.351098,
+    "lng": 49.810602,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 207,
+    "osmId": "node/1809771380",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.368442,
+    "lng": 49.816566,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 208,
+    "osmId": "node/1809771381",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.36923,
+    "lng": 49.834504,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 209,
+    "osmId": "node/1809771382",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.370286,
+    "lng": 49.83706,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 210,
+    "osmId": "node/1809771404",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.373654,
+    "lng": 49.845374,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 211,
+    "osmId": "node/1809771405",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.374716,
+    "lng": 49.841344,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 212,
+    "osmId": "node/1809771410",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.38398,
+    "lng": 49.803311,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 213,
+    "osmId": "node/1809771427",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.38398,
+    "lng": 49.841189,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 214,
+    "osmId": "node/1809771428",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.385678,
+    "lng": 49.812039,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 215,
+    "osmId": "node/1809771429",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.38979,
+    "lng": 49.883348,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 216,
+    "osmId": "node/1809771431",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.390236,
+    "lng": 49.860324,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 217,
+    "osmId": "node/1809771432",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.391216,
+    "lng": 49.802302,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 218,
+    "osmId": "node/1809771434",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.40024,
+    "lng": 49.838716,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 219,
+    "osmId": "node/1809771435",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.401115,
+    "lng": 49.849576,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 220,
+    "osmId": "node/1809771436",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.402712,
+    "lng": 49.851965,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 221,
+    "osmId": "node/1809771437",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.41098,
+    "lng": 49.94204,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 222,
+    "osmId": "node/1809771438",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.417669,
+    "lng": 49.840972,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 223,
+    "osmId": "node/1809771444",
+    "name": "YapıKredi Bank ATM",
+    "bank": "YapıKredi Bank",
+    "lat": 40.369245,
+    "lng": 49.81696,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 224,
+    "osmId": "node/1809771445",
+    "name": "YapıKredi Bank ATM",
+    "bank": "YapıKredi Bank",
+    "lat": 40.404305,
+    "lng": 49.836323,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 225,
+    "osmId": "node/1809771448",
+    "name": "Azər-Türk Bank ATM",
+    "bank": "Azər-Türk Bank",
+    "lat": 40.383451,
+    "lng": 49.878002,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 226,
+    "osmId": "node/1809771450",
+    "name": "Azər-Türk Bank ATM",
+    "bank": "Azər-Türk Bank",
+    "lat": 40.40011,
+    "lng": 49.8323,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 227,
+    "osmId": "node/1809771451",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.37195,
+    "lng": 49.816525,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 228,
+    "osmId": "node/1809771452",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.372601,
+    "lng": 49.842847,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 229,
+    "osmId": "node/1809771453",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.373236,
+    "lng": 49.841849,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 230,
+    "osmId": "node/1809771454",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.373401,
+    "lng": 49.84458,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 231,
+    "osmId": "node/1809771455",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.379951,
+    "lng": 49.854262,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 232,
+    "osmId": "node/1809771456",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.384462,
+    "lng": 49.803128,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 233,
+    "osmId": "node/1809771457",
+    "name": "Bank Respublika",
+    "bank": "Bank Respublika",
+    "lat": 40.401171,
+    "lng": 49.874226,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 234,
+    "osmId": "node/1809771458",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.402945,
+    "lng": 49.836833,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 235,
+    "osmId": "node/1809771459",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.411503,
+    "lng": 49.942887,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 236,
+    "osmId": "node/1809771460",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.42896,
+    "lng": 49.956204,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 237,
+    "osmId": "node/1809771466",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.393683,
+    "lng": 49.924559
+  },
+  {
+    "id": 238,
+    "osmId": "node/1809771467",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.406596,
+    "lng": 49.886825
+  },
+  {
+    "id": 239,
+    "osmId": "node/1809771479",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.357763,
+    "lng": 50.076472,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 240,
+    "osmId": "node/1809771484",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.375219,
+    "lng": 49.978486
+  },
+  {
+    "id": 241,
+    "osmId": "node/1809771489",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.385533,
+    "lng": 49.809673
+  },
+  {
+    "id": 242,
+    "osmId": "node/1809771493",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.38666,
+    "lng": 49.958144
+  },
+  {
+    "id": 243,
+    "osmId": "node/1809771495",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.389145,
+    "lng": 49.9151
+  },
+  {
+    "id": 244,
+    "osmId": "node/1809771496",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.393435,
+    "lng": 49.836683,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 245,
+    "osmId": "node/1809771498",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.394146,
+    "lng": 49.84246
+  },
+  {
+    "id": 246,
+    "osmId": "node/1809771499",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.396419,
+    "lng": 49.871921,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 247,
+    "osmId": "node/1809771500",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.404753,
+    "lng": 49.804089
+  },
+  {
+    "id": 248,
+    "osmId": "node/1809771501",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.411574,
+    "lng": 49.837659
+  },
+  {
+    "id": 249,
+    "osmId": "node/1809771502",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.411683,
+    "lng": 49.966019,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 250,
+    "osmId": "node/1809771503",
+    "name": "Azərbaycan Sənaye Bankı ATM",
+    "bank": "Azərbaycan Sənaye Bankı",
+    "lat": 40.421107,
+    "lng": 49.864562,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 251,
+    "osmId": "node/1809771504",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.471939,
+    "lng": 49.944958
+  },
+  {
+    "id": 252,
+    "osmId": "node/1846110381",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.411748,
+    "lng": 49.968652,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 253,
+    "osmId": "node/1846110562",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.41264,
+    "lng": 49.968119
+  },
+  {
+    "id": 254,
+    "osmId": "node/1863524330",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.398622,
+    "lng": 49.832041,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 255,
+    "osmId": "node/1933568260",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.358577,
+    "lng": 49.947576,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 256,
+    "osmId": "node/2099404258",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.420437,
+    "lng": 49.877903,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 257,
+    "osmId": "node/2692608602",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.4217,
+    "lng": 49.798834,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 258,
+    "osmId": "node/2726738973",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.398879,
+    "lng": 49.949596
+  },
+  {
+    "id": 259,
+    "osmId": "node/2726738975",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.400238,
+    "lng": 49.939178
+  },
+  {
+    "id": 260,
+    "osmId": "node/2763321697",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.338835,
+    "lng": 49.804626,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 261,
+    "osmId": "node/2763322484",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.339496,
+    "lng": 49.805683,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 262,
+    "osmId": "node/2934120285",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.391492,
+    "lng": 49.905929,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 263,
+    "osmId": "node/3174394263",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.419098,
+    "lng": 49.811345,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 264,
+    "osmId": "node/3330625831",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.386819,
+    "lng": 49.97596,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 265,
+    "osmId": "node/3606537984",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.408241,
+    "lng": 49.958047,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 266,
+    "osmId": "node/3676462607",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.432371,
+    "lng": 49.804765,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 267,
+    "osmId": "node/3773016526",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.347119,
+    "lng": 49.810379,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 268,
+    "osmId": "node/3871142531",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.37865,
+    "lng": 49.830395,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 269,
+    "osmId": "node/3871142535",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.378752,
+    "lng": 49.830559,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 270,
+    "osmId": "node/4109817130",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.383432,
+    "lng": 49.877829,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 271,
+    "osmId": "node/4231193794",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.415164,
+    "lng": 49.836489,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 272,
+    "osmId": "node/4293433586",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.374161,
+    "lng": 49.832699,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 273,
+    "osmId": "node/4305590091",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.389995,
+    "lng": 49.795623
+  },
+  {
+    "id": 274,
+    "osmId": "node/4305614989",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.389848,
+    "lng": 49.795182
+  },
+  {
+    "id": 275,
+    "osmId": "node/4407729308",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.416107,
+    "lng": 49.963569,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 276,
+    "osmId": "node/4407740826",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.417615,
+    "lng": 49.96434,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 277,
+    "osmId": "node/4407829592",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.459144,
+    "lng": 49.922816,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 278,
+    "osmId": "node/4411709911",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.436451,
+    "lng": 49.959325,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 279,
+    "osmId": "node/4411712490",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.436386,
+    "lng": 49.959265,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 280,
+    "osmId": "node/4422762489",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.389224,
+    "lng": 49.95336,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 281,
+    "osmId": "node/4423412693",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.371646,
+    "lng": 49.833494,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 282,
+    "osmId": "node/4427993608",
+    "name": "AFB Bank ATM",
+    "bank": "AFB Bank",
+    "lat": 40.350238,
+    "lng": 49.834742,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 283,
+    "osmId": "node/4442670940",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.402037,
+    "lng": 49.869743
+  },
+  {
+    "id": 284,
+    "osmId": "node/4467183591",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.385966,
+    "lng": 49.95499,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 285,
+    "osmId": "node/4479460490",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.366027,
+    "lng": 49.831498,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 286,
+    "osmId": "node/4479474490",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.366024,
+    "lng": 49.8315,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 287,
+    "osmId": "node/4479475189",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.403386,
+    "lng": 49.871385,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 288,
+    "osmId": "node/4481184298",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.401992,
+    "lng": 49.869638,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 289,
+    "osmId": "node/4481360290",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.379067,
+    "lng": 49.846685,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 290,
+    "osmId": "node/4481361389",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.37908,
+    "lng": 49.846722,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 291,
+    "osmId": "node/4483440391",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.400258,
+    "lng": 49.801078,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 292,
+    "osmId": "node/4483906893",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.377163,
+    "lng": 49.853235,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 293,
+    "osmId": "node/4484232191",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.341442,
+    "lng": 49.81064,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 294,
+    "osmId": "node/4485050991",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.343474,
+    "lng": 49.810615,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 295,
+    "osmId": "node/4485052290",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.344675,
+    "lng": 49.810628,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 296,
+    "osmId": "node/4485161712",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.341623,
+    "lng": 49.838863,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 297,
+    "osmId": "node/4485260691",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.318246,
+    "lng": 49.82136,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 298,
+    "osmId": "node/4485378889",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.328866,
+    "lng": 49.818587,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 299,
+    "osmId": "node/4487145491",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.424601,
+    "lng": 49.824117,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 300,
+    "osmId": "node/4487630390",
+    "name": "Azərbaycan Sənaye Bankı ATM",
+    "bank": "Azərbaycan Sənaye Bankı",
+    "lat": 40.371914,
+    "lng": 49.837861,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 301,
+    "osmId": "node/4488591589",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.383239,
+    "lng": 49.872041,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 302,
+    "osmId": "node/4488744391",
+    "name": "Bank BTB ATM",
+    "bank": "Bank BTB",
+    "lat": 40.371871,
+    "lng": 49.837883,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 303,
+    "osmId": "node/4490607889",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.465323,
+    "lng": 50.05173,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 304,
+    "osmId": "node/4493519892",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.411037,
+    "lng": 49.96855,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 305,
+    "osmId": "node/4494662493",
+    "name": "Azər-Türk Bank ATM",
+    "bank": "Azər-Türk Bank",
+    "lat": 40.378274,
+    "lng": 49.868482,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 306,
+    "osmId": "node/4494669093",
+    "name": "PAŞA Bank ATM",
+    "bank": "PAŞA Bank",
+    "lat": 40.378994,
+    "lng": 49.846985,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 307,
+    "osmId": "node/4494669190",
+    "name": "Expressbank ATM",
+    "bank": "Expressbank",
+    "lat": 40.378931,
+    "lng": 49.847014,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 308,
+    "osmId": "node/4494669290",
+    "name": "AccessBank ATM",
+    "bank": "AccessBank",
+    "lat": 40.378899,
+    "lng": 49.847028,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 309,
+    "osmId": "node/4494670489",
+    "name": "VTB Bank (Azerbaijan) ATM",
+    "bank": "VTB Bank (Azerbaijan)",
+    "lat": 40.379117,
+    "lng": 49.84684,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 310,
+    "osmId": "node/4494670490",
+    "name": "YapıKredi Bank ATM",
+    "bank": "YapıKredi Bank",
+    "lat": 40.379171,
+    "lng": 49.84676,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 311,
+    "osmId": "node/4513842489",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.398415,
+    "lng": 49.812308,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 312,
+    "osmId": "node/4564275489",
+    "name": "PAŞA Bank ATM",
+    "bank": "PAŞA Bank",
+    "lat": 40.374963,
+    "lng": 49.861739,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 313,
+    "osmId": "node/4564949290",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.353445,
+    "lng": 49.831015,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 314,
+    "osmId": "node/4583693893",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.406716,
+    "lng": 49.957616
+  },
+  {
+    "id": 315,
+    "osmId": "node/4589062391",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.3996,
+    "lng": 49.87292,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 316,
+    "osmId": "node/4589104381",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.380159,
+    "lng": 49.810471
+  },
+  {
+    "id": 317,
+    "osmId": "node/4613356990",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.393604,
+    "lng": 49.839549,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 318,
+    "osmId": "node/4646622291",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.398774,
+    "lng": 49.811944,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 319,
+    "osmId": "node/4651094793",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.398518,
+    "lng": 49.816033,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 320,
+    "osmId": "node/4686323692",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.414406,
+    "lng": 49.804217
+  },
+  {
+    "id": 321,
+    "osmId": "node/4696817491",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.380218,
+    "lng": 49.8173,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 322,
+    "osmId": "node/4700589389",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.370784,
+    "lng": 49.955315
+  },
+  {
+    "id": 323,
+    "osmId": "node/4717241689",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.416315,
+    "lng": 49.833886,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 324,
+    "osmId": "node/4732042924",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.384833,
+    "lng": 49.803247,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 325,
+    "osmId": "node/4732061121",
+    "name": "YapıKredi Bank ATM",
+    "bank": "YapıKredi Bank",
+    "lat": 40.384642,
+    "lng": 49.803177,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 326,
+    "osmId": "node/4741055621",
+    "name": "Expressbank ATM",
+    "bank": "Expressbank",
+    "lat": 40.418384,
+    "lng": 49.96313,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 327,
+    "osmId": "node/4747167423",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.375306,
+    "lng": 49.842963
+  },
+  {
+    "id": 328,
+    "osmId": "node/4760514797",
+    "name": "Bank Avrasiya ATM",
+    "bank": "Bank Avrasiya",
+    "lat": 40.375639,
+    "lng": 49.851389,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 329,
+    "osmId": "node/4809239721",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.379911,
+    "lng": 49.865737,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 330,
+    "osmId": "node/4809476624",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.377369,
+    "lng": 49.858741,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 331,
+    "osmId": "node/4809488721",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.376215,
+    "lng": 49.860698,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 332,
+    "osmId": "node/4811250721",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.416677,
+    "lng": 49.905757,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 333,
+    "osmId": "node/4815911827",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.367169,
+    "lng": 49.959705,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 334,
+    "osmId": "node/4833153587",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.399644,
+    "lng": 49.848363,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 335,
+    "osmId": "node/4839485821",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.430585,
+    "lng": 49.848403
+  },
+  {
+    "id": 336,
+    "osmId": "node/4849808123",
+    "name": "PAŞA Bank ATM",
+    "bank": "PAŞA Bank",
+    "lat": 40.399587,
+    "lng": 49.849795,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 337,
+    "osmId": "node/4920462122",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.372228,
+    "lng": 49.84965,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 338,
+    "osmId": "node/4997079632",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.404478,
+    "lng": 49.857568,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 339,
+    "osmId": "node/4997079728",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.41807,
+    "lng": 49.932904,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 340,
+    "osmId": "node/5003335022",
+    "name": "VTB Bank (Azerbaijan) ATM",
+    "bank": "VTB Bank (Azerbaijan)",
+    "lat": 40.401233,
+    "lng": 49.852386,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 341,
+    "osmId": "node/5003346421",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.402175,
+    "lng": 49.851444,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 342,
+    "osmId": "node/5030028125",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.386583,
+    "lng": 49.855768,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 343,
+    "osmId": "node/5135566361",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.415858,
+    "lng": 49.815112
+  },
+  {
+    "id": 344,
+    "osmId": "node/5176408023",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.460533,
+    "lng": 50.051012,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 345,
+    "osmId": "node/5197662322",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.355052,
+    "lng": 49.809035,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 346,
+    "osmId": "node/5277957921",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.400194,
+    "lng": 49.838734,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 347,
+    "osmId": "node/5294217327",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.411358,
+    "lng": 49.897026,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 348,
+    "osmId": "node/5302097623",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.454579,
+    "lng": 49.745066,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 349,
+    "osmId": "node/5302109423",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.454656,
+    "lng": 49.744935,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 350,
+    "osmId": "node/5308625683",
+    "name": "TuranBank ATM",
+    "bank": "TuranBank",
+    "lat": 40.390947,
+    "lng": 49.823688,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 351,
+    "osmId": "node/5419741321",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.440774,
+    "lng": 50.013105,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 352,
+    "osmId": "node/5524203222",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.401352,
+    "lng": 49.87306,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 353,
+    "osmId": "node/5529954425",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.463353,
+    "lng": 50.050345,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 354,
+    "osmId": "node/5529954426",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.46208,
+    "lng": 50.049381,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 355,
+    "osmId": "node/5529954427",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.462035,
+    "lng": 50.049425,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 356,
+    "osmId": "node/5529956322",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.463354,
+    "lng": 50.050401,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 357,
+    "osmId": "node/5555199631",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.432538,
+    "lng": 50.058487,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 358,
+    "osmId": "node/5555210724",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.359496,
+    "lng": 50.071104,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 359,
+    "osmId": "node/5558386043",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.420259,
+    "lng": 49.934455,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 360,
+    "osmId": "node/5566530522",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.39383,
+    "lng": 49.806967
+  },
+  {
+    "id": 361,
+    "osmId": "node/5602478422",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.3735,
+    "lng": 49.84488,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 362,
+    "osmId": "node/5674532021",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.376915,
+    "lng": 49.848169,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 363,
+    "osmId": "node/5874141885",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.418414,
+    "lng": 49.963207,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 364,
+    "osmId": "node/5981605087",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.368684,
+    "lng": 49.83618,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 365,
+    "osmId": "node/5981612489",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.391337,
+    "lng": 49.841665,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 366,
+    "osmId": "node/5981612490",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.386223,
+    "lng": 49.837005,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 367,
+    "osmId": "node/5981613186",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.385352,
+    "lng": 49.84474,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 368,
+    "osmId": "node/5981613187",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.371423,
+    "lng": 49.848628,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 369,
+    "osmId": "node/5983667785",
+    "name": "Expressbank ATM",
+    "bank": "Expressbank",
+    "lat": 40.373713,
+    "lng": 49.842758,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 370,
+    "osmId": "node/5999759595",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.424482,
+    "lng": 49.959385,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 371,
+    "osmId": "node/6259312185",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.381124,
+    "lng": 49.852966,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 372,
+    "osmId": "node/6284230292",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.466058,
+    "lng": 49.829416,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 373,
+    "osmId": "node/6323465085",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.407009,
+    "lng": 49.712963,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 374,
+    "osmId": "node/6359450585",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.444621,
+    "lng": 49.97365,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 375,
+    "osmId": "node/6373447385",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.416636,
+    "lng": 49.965363,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 376,
+    "osmId": "node/6418252591",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.374687,
+    "lng": 49.81104,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 377,
+    "osmId": "node/6418315386",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.373247,
+    "lng": 49.811891,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 378,
+    "osmId": "node/6434248485",
+    "name": "Expressbank ATM",
+    "bank": "Expressbank",
+    "lat": 40.371965,
+    "lng": 49.839069,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 379,
+    "osmId": "node/6470000393",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.394295,
+    "lng": 49.794982,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 380,
+    "osmId": "node/7150389471",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.367905,
+    "lng": 49.835858,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 381,
+    "osmId": "node/7491801117",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.37724,
+    "lng": 49.841775,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 382,
+    "osmId": "node/7725866285",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.367197,
+    "lng": 49.959706,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 383,
+    "osmId": "node/7725866585",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.346888,
+    "lng": 49.990848,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 384,
+    "osmId": "node/7944388188",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.381403,
+    "lng": 49.869675,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 385,
+    "osmId": "node/8218846265",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.413865,
+    "lng": 49.844178,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 386,
+    "osmId": "node/8218846266",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.413858,
+    "lng": 49.84414,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 387,
+    "osmId": "node/8581946274",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.322362,
+    "lng": 49.734655
+  },
+  {
+    "id": 388,
+    "osmId": "node/8581946275",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.326001,
+    "lng": 49.742157,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 389,
+    "osmId": "node/8598872789",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.397855,
+    "lng": 49.814051,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 390,
+    "osmId": "node/8598872792",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.397938,
+    "lng": 49.813962,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 391,
+    "osmId": "node/8598872793",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.397894,
+    "lng": 49.814008,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 392,
+    "osmId": "node/8598872797",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.397807,
+    "lng": 49.814106,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 393,
+    "osmId": "node/8598895452",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.395956,
+    "lng": 49.815562,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 394,
+    "osmId": "node/8618168690",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.382204,
+    "lng": 49.854154
+  },
+  {
+    "id": 395,
+    "osmId": "node/8859240097",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.382404,
+    "lng": 49.844027,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 396,
+    "osmId": "node/9678406767",
+    "name": "Bank Respublika ATM",
+    "bank": "Bank Respublika",
+    "lat": 40.385663,
+    "lng": 49.828428,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 397,
+    "osmId": "node/9740274558",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.467536,
+    "lng": 49.842459,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 398,
+    "osmId": "node/9744012511",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.393924,
+    "lng": 49.835013,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 399,
+    "osmId": "node/9744012512",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.393934,
+    "lng": 49.835079,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 400,
+    "osmId": "node/9765268375",
+    "name": "Azərbaycan Sənaye Bankı ATM",
+    "bank": "Azərbaycan Sənaye Bankı",
+    "lat": 40.411254,
+    "lng": 49.896861,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 401,
+    "osmId": "node/9812811344",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.371526,
+    "lng": 49.848574,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 402,
+    "osmId": "node/9902643280",
+    "name": "TuranBank ATM",
+    "bank": "TuranBank",
+    "lat": 40.343384,
+    "lng": 49.810215,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 403,
+    "osmId": "node/9902643314",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.340726,
+    "lng": 49.810494,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 404,
+    "osmId": "node/9902680783",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.343416,
+    "lng": 49.810614,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 405,
+    "osmId": "node/10036005617",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.338591,
+    "lng": 49.807279,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 406,
+    "osmId": "node/10199120041",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.375617,
+    "lng": 49.816191,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 407,
+    "osmId": "node/10199120043",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.379101,
+    "lng": 49.846781,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 408,
+    "osmId": "node/10199120046",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.395559,
+    "lng": 49.947426,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 409,
+    "osmId": "node/10199120048",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.406273,
+    "lng": 49.814131,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 410,
+    "osmId": "node/10199120049",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.403517,
+    "lng": 49.807078,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 411,
+    "osmId": "node/10199120050",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.452169,
+    "lng": 49.742939,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 412,
+    "osmId": "node/10199120051",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.372499,
+    "lng": 49.818841,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 413,
+    "osmId": "node/10199120052",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.407418,
+    "lng": 49.861523,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 414,
+    "osmId": "node/10199120054",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.37623,
+    "lng": 49.954024,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 415,
+    "osmId": "node/10199120056",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.336824,
+    "lng": 49.779583,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 416,
+    "osmId": "node/10199120057",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.397205,
+    "lng": 49.952954,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 417,
+    "osmId": "node/10199120058",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.382962,
+    "lng": 49.871718,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 418,
+    "osmId": "node/10199120059",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.412344,
+    "lng": 49.93056,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 419,
+    "osmId": "node/10199120062",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.405361,
+    "lng": 49.883139,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 420,
+    "osmId": "node/10199120063",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.400386,
+    "lng": 49.932252,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 421,
+    "osmId": "node/10199120065",
+    "name": "Rabitəbank + ATM \\ Bakı, Nərimanov",
+    "bank": "Rabitəbank",
+    "lat": 40.402868,
+    "lng": 49.868339,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 422,
+    "osmId": "node/10199120071",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.3767,
+    "lng": 49.907085,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 423,
+    "osmId": "node/10199120072",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.388674,
+    "lng": 49.871028,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 424,
+    "osmId": "node/10199120073",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.381525,
+    "lng": 49.897271,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 425,
+    "osmId": "node/10199120080",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.394795,
+    "lng": 49.87101,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 426,
+    "osmId": "node/10199120081",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.385308,
+    "lng": 49.828636,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 427,
+    "osmId": "node/10199120082",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.417864,
+    "lng": 49.931373,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 428,
+    "osmId": "node/10199120083",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.401699,
+    "lng": 49.851547,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 429,
+    "osmId": "node/10199120088",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.373149,
+    "lng": 49.842428,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 430,
+    "osmId": "node/10199120089",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.385627,
+    "lng": 49.844646,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 431,
+    "osmId": "node/10199120090",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.384288,
+    "lng": 49.803914,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 432,
+    "osmId": "node/10199120091",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.403411,
+    "lng": 49.870821,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 433,
+    "osmId": "node/10199120093",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.366313,
+    "lng": 49.817376,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 434,
+    "osmId": "node/10199120094",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.377612,
+    "lng": 49.834335,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 435,
+    "osmId": "node/10199120095",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.385714,
+    "lng": 49.96018,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 436,
+    "osmId": "node/10199120097",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.409099,
+    "lng": 49.808066,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 437,
+    "osmId": "node/10199120098",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.417268,
+    "lng": 49.838807,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 438,
+    "osmId": "node/10199120099",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.370974,
+    "lng": 49.834257,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 439,
+    "osmId": "node/10199120100",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.380525,
+    "lng": 49.857183,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 440,
+    "osmId": "node/10199120101",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.367325,
+    "lng": 49.830143,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 441,
+    "osmId": "node/10204670045",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.491387,
+    "lng": 49.954472,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 442,
+    "osmId": "node/10204670046",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.491456,
+    "lng": 49.954416,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 443,
+    "osmId": "node/10222152161",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.465924,
+    "lng": 49.944856,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 444,
+    "osmId": "node/10222152162",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.465817,
+    "lng": 49.9448,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 445,
+    "osmId": "node/10268386265",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.465888,
+    "lng": 49.828074,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 446,
+    "osmId": "node/10276526770",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.44902,
+    "lng": 49.843842,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 447,
+    "osmId": "node/10276906474",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.374867,
+    "lng": 49.94244,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 448,
+    "osmId": "node/10276920566",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.361361,
+    "lng": 49.956632,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 449,
+    "osmId": "node/10278860883",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.435407,
+    "lng": 49.84459,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 450,
+    "osmId": "node/10300930248",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.439462,
+    "lng": 49.810528,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 451,
+    "osmId": "node/10302993967",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.441105,
+    "lng": 49.831861,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 452,
+    "osmId": "node/10537560780",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.44697,
+    "lng": 49.774638,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 453,
+    "osmId": "node/10540422134",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.478939,
+    "lng": 49.753316,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 454,
+    "osmId": "node/10540422135",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.478883,
+    "lng": 49.753267,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 455,
+    "osmId": "node/10596696209",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.403446,
+    "lng": 49.872698,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 456,
+    "osmId": "node/10754326153",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.374238,
+    "lng": 50.085594,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 457,
+    "osmId": "node/10778633082",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.439574,
+    "lng": 50.093982,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 458,
+    "osmId": "node/10778634217",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.449781,
+    "lng": 50.08833,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 459,
+    "osmId": "node/10778634219",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.44977,
+    "lng": 50.088272,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 460,
+    "osmId": "node/10816870768",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.436359,
+    "lng": 49.930329,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 461,
+    "osmId": "node/10822540855",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.444449,
+    "lng": 49.943821,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 462,
+    "osmId": "node/10822660678",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.439101,
+    "lng": 49.938588,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 463,
+    "osmId": "node/10832410192",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.433172,
+    "lng": 49.983354,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 464,
+    "osmId": "node/10832410193",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.433228,
+    "lng": 49.983417,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 465,
+    "osmId": "node/10911049061",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.393516,
+    "lng": 49.833984,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 466,
+    "osmId": "node/10911049062",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.461258,
+    "lng": 49.728283,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 467,
+    "osmId": "node/10911049063",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.39885,
+    "lng": 49.917385,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 468,
+    "osmId": "node/10911049064",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.409203,
+    "lng": 49.864331,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 469,
+    "osmId": "node/10951901040",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.461206,
+    "lng": 49.727509,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 470,
+    "osmId": "node/10951901041",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.461253,
+    "lng": 49.727431,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 471,
+    "osmId": "node/10964044591",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.441398,
+    "lng": 49.748105,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 472,
+    "osmId": "node/11094268130",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.517722,
+    "lng": 50.070964,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 473,
+    "osmId": "node/11172695880",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.424267,
+    "lng": 49.779165,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 474,
+    "osmId": "node/11275969176",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.321729,
+    "lng": 49.734536,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 475,
+    "osmId": "node/11282002343",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.327744,
+    "lng": 49.741783,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 476,
+    "osmId": "node/11282007430",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.331339,
+    "lng": 49.745785,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 477,
+    "osmId": "node/11284595492",
+    "name": "Bank Avrasiya ATM",
+    "bank": "Bank Avrasiya",
+    "lat": 40.324712,
+    "lng": 49.72894,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 478,
+    "osmId": "node/11758459550",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.417381,
+    "lng": 49.822571,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 479,
+    "osmId": "node/11877036937",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.378758,
+    "lng": 49.830647,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 480,
+    "osmId": "node/11877036938",
+    "name": "Premium Bank ATM",
+    "bank": "Premium Bank",
+    "lat": 40.378738,
+    "lng": 49.830515,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 481,
+    "osmId": "node/11879112852",
+    "name": "XalqBank ATM",
+    "bank": "XalqBank",
+    "lat": 40.365318,
+    "lng": 49.835982,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 482,
+    "osmId": "node/11879170182",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.370145,
+    "lng": 49.834457,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 483,
+    "osmId": "node/11879170192",
+    "name": "Azər-Türk Bank ATM",
+    "bank": "Azər-Türk Bank",
+    "lat": 40.370178,
+    "lng": 49.834441,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 484,
+    "osmId": "node/11879170223",
+    "name": "Bank of Baku ATM",
+    "bank": "Bank of Baku",
+    "lat": 40.3698,
+    "lng": 49.83429,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 485,
+    "osmId": "node/11879170227",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.37016,
+    "lng": 49.83445,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 486,
+    "osmId": "node/11881148500",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.384522,
+    "lng": 49.828876,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 487,
+    "osmId": "node/11881148522",
+    "name": "VTB Bank (Azerbaijan) ATM",
+    "bank": "VTB Bank (Azerbaijan)",
+    "lat": 40.378756,
+    "lng": 49.830605,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 488,
+    "osmId": "node/11881148544",
+    "name": "Unibank ATM",
+    "bank": "Unibank",
+    "lat": 40.38408,
+    "lng": 49.837856,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 489,
+    "osmId": "node/11881148549",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.384088,
+    "lng": 49.837882,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 490,
+    "osmId": "node/11881148568",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.384076,
+    "lng": 49.837826,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 491,
+    "osmId": "node/11883518330",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.378143,
+    "lng": 49.834247,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 492,
+    "osmId": "node/11883518356",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.378131,
+    "lng": 49.834195,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 493,
+    "osmId": "node/11883774965",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.375107,
+    "lng": 49.818802,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 494,
+    "osmId": "node/11883782698",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.374494,
+    "lng": 49.818928,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 495,
+    "osmId": "node/11883782704",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.3744,
+    "lng": 49.81887,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 496,
+    "osmId": "node/11891701070",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.369765,
+    "lng": 49.834708
+  },
+  {
+    "id": 497,
+    "osmId": "node/11900373950",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.41329,
+    "lng": 49.828244,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 498,
+    "osmId": "node/12192787001",
+    "name": "Expressbank ATM",
+    "bank": "Expressbank",
+    "lat": 40.370698,
+    "lng": 49.849764,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 499,
+    "osmId": "node/12193480565",
+    "name": "Azər-Türk Bank ATM",
+    "bank": "Azər-Türk Bank",
+    "lat": 40.366045,
+    "lng": 49.831485,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 500,
+    "osmId": "node/12193480566",
+    "name": "VTB Bank (Azerbaijan) ATM",
+    "bank": "VTB Bank (Azerbaijan)",
+    "lat": 40.366041,
+    "lng": 49.831487,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 501,
+    "osmId": "node/12193480568",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.371503,
+    "lng": 49.842684,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 502,
+    "osmId": "node/12229526520",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.455764,
+    "lng": 49.741564,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 503,
+    "osmId": "node/12344508223",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.385278,
+    "lng": 49.850674
+  },
+  {
+    "id": 504,
+    "osmId": "node/12347954136",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.367429,
+    "lng": 49.839235,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 505,
+    "osmId": "node/12348840981",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.37443,
+    "lng": 49.850514
+  },
+  {
+    "id": 506,
+    "osmId": "node/12348875321",
+    "name": "Yelo Bank ATM",
+    "bank": "Yelo Bank",
+    "lat": 40.379295,
+    "lng": 49.852107,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 507,
+    "osmId": "node/12628182802",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.385617,
+    "lng": 49.805752
+  },
+  {
+    "id": 508,
+    "osmId": "node/12782557285",
+    "name": "Rabitəbank ATM",
+    "bank": "Rabitəbank",
+    "lat": 40.379227,
+    "lng": 49.844541,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 509,
+    "osmId": "node/12909057501",
+    "name": "Azərbaycan Beynəlxalq Bankı ATM",
+    "bank": "Azərbaycan Beynəlxalq Bankı",
+    "lat": 40.373364,
+    "lng": 49.832313,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 510,
+    "osmId": "node/12969159101",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.388934,
+    "lng": 49.961672,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 511,
+    "osmId": "node/13136975023",
+    "name": "ATM",
+    "bank": "Unknown",
+    "lat": 40.463121,
+    "lng": 50.049177
+  },
+  {
+    "id": 512,
+    "osmId": "node/13775814728",
+    "name": "Kapital Bank ATM",
+    "bank": "Kapital Bank",
+    "lat": 40.394783,
+    "lng": 49.838409,
+    "opening_hours": "24/7",
+    "is24h": true
+  },
+  {
+    "id": 513,
+    "osmId": "node/14250309701",
+    "name": "ABB ATM",
+    "bank": "ABB",
+    "lat": 40.413179,
+    "lng": 49.828386,
+    "opening_hours": "24/7",
+    "is24h": true
+  }
+]

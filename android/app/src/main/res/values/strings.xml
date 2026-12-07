@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">ATM Map</string>
+    <string name="title_activity_main">ATM Map</string>
+    <string name="package_name">com.atmmap.app</string>
+    <string name="custom_url_scheme">com.atmmap.app</string>
+</resources>

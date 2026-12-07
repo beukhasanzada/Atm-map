@@ -1,0 +1,9 @@
+{
+  "name": "atm-map-data-pipeline",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "osm-pbf-parser": "^2.3.0",
+    "through2": "^5.0.13"
+  }
+}

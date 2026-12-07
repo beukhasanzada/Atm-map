@@ -1,0 +1,535 @@
+<!doctype html>
+<html lang="en" data-theme="swiss">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta id="meta-theme-color" name="theme-color" content="#0F1E36" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="ATM Map" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="/icons/icon-192.png" />
+    <title>ATM Map</title>
+    <script>
+      (function () {
+        var metaColors = { swiss: '#0F1E36', night: '#0F1419', daylight: '#1E3A8A', sand: '#183124' };
+        try {
+          var raw = localStorage.getItem('atm_map_prefs');
+          if (raw) {
+            var p = JSON.parse(raw);
+            if (p && metaColors[p.theme]) {
+              document.documentElement.dataset.theme = p.theme;
+              var m = document.getElementById('meta-theme-color');
+              if (m) m.setAttribute('content', metaColors[p.theme]);
+            }
+            if (p && (p.lang === 'az' || p.lang === 'ru' || p.lang === 'en')) {
+              document.documentElement.lang = p.lang;
+            }
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <style>
+      html, body { margin: 0; height: 100%; overflow: hidden; background: #F7F4EC; }
+      html[data-theme="night"], html[data-theme="night"] body { background: #0F1419; }
+      html[data-theme="daylight"], html[data-theme="daylight"] body { background: #FFFFFF; }
+      html[data-theme="sand"], html[data-theme="sand"] body { background: #F3EFE6; }
+      .app-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        padding: env(safe-area-inset-top) 24px env(safe-area-inset-bottom);
+        background: #F7F4EC;
+        color: #0F1E36;
+        font-family: 'Inter', system-ui, -apple-system, sans-serif;
+        opacity: 1;
+        transition: opacity 300ms ease;
+      }
+      html[data-theme="night"] .app-splash { background: #0F1419; color: #F3F5F7; }
+      html[data-theme="daylight"] .app-splash { background: #FFFFFF; color: #1E3A8A; }
+      html[data-theme="sand"] .app-splash { background: #F3EFE6; color: #183124; }
+      .app-splash.is-hidden { opacity: 0; pointer-events: none; }
+      .app-splash[hidden] { display: none !important; }
+      .splash-logo { border-radius: 20px; box-shadow: 0 8px 24px rgba(0, 0, 0, 0.14); }
+      .splash-title { font-size: 20px; font-weight: 700; letter-spacing: -0.01em; }
+      .splash-track { width: 140px; height: 4px; border-radius: 999px; background: rgba(128, 128, 128, 0.22); overflow: hidden; }
+      .splash-bar { width: 45%; height: 100%; border-radius: 999px; background: currentColor; animation: splash-slide 1.1s ease-in-out infinite; }
+      .splash-status { font-size: 13px; opacity: 0.72; }
+      @keyframes splash-slide {
+        0% { transform: translateX(-100%); }
+        100% { transform: translateX(240%); }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Instant theme-aware entry splash screen (fades out on first map render) -->
+    <div id="app-splash" class="app-splash" role="status" aria-live="polite">
+      <img src="/icons/logo.png" alt="" class="splash-logo" width="88" height="88" />
+      <div class="splash-title">ATM Map</div>
+      <div class="splash-track" aria-hidden="true"><div class="splash-bar"></div></div>
+      <div id="splash-status" class="splash-status" data-i18n="loading_map">Loading map…</div>
+    </div>
+    <script>
+      (function () {
+        var labels = { az: 'Xəritə yüklənir…', ru: 'Загрузка карты…', en: 'Loading map…' };
+        var el = document.getElementById('splash-status');
+        var lang = document.documentElement.lang;
+        if (el && labels[lang]) el.textContent = labels[lang];
+      })();
+    </script>
+
+    <!-- Full-screen interactive map -->
+    <div id="map"></div>
+
+    <!-- Floating compact single-row Swiss Utility top bar -->
+    <header id="top-bar">
+      <div id="top-row">
+        <div id="top-status-cluster">
+          <div id="connection-badge" class="status-pill is-online" aria-live="polite">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="connection-text">Online · Baku</span>
+          </div>
+          <span id="test-location-badge" class="status-subpill" data-i18n="status_test_gps" hidden>
+            Test GPS
+          </span>
+        </div>
+
+        <div id="top-actions" role="toolbar" aria-label="Filters and menu">
+          <button
+            id="btn-open-filters"
+            class="icon-btn"
+            type="button"
+            aria-label="Filters"
+            data-i18n-aria="filters"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="7" y1="12" x2="17" y2="12" />
+              <line x1="10" y1="18" x2="14" y2="18" />
+            </svg>
+            <span id="filter-badge" class="icon-badge mono-num" hidden>0</span>
+          </button>
+
+          <button
+            id="btn-toggle-debug"
+            class="icon-btn"
+            type="button"
+            aria-label="Menu"
+            data-i18n-aria="menu"
+            aria-pressed="false"
+            aria-expanded="false"
+          >
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="7" x2="20" y2="7" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="17" x2="20" y2="17" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Transient notices -->
+      <div id="top-notices">
+        <span id="tap-hint" class="notice-pill notice-accent" data-i18n="tap_map" hidden>
+          Tap the map
+        </span>
+        <span id="area-notice" class="notice-pill notice-warn" data-i18n="area_not_downloaded" hidden>
+          Area not downloaded
+        </span>
+        <span id="loading-atms" class="notice-pill notice-muted" data-i18n="loading_atms" hidden>
+          Loading ATMs…
+        </span>
+      </div>
+
+      <div id="gps-toast" class="gps-toast" role="status" hidden></div>
+
+      <div id="secure-context-banner" class="secure-banner" role="alert" data-i18n="gps_requires_https" hidden>
+        GPS requires HTTPS or localhost
+      </div>
+
+      <!-- Dismissible first-run GPS country suggestion card -->
+      <div id="gps-suggestion" class="gps-suggestion" hidden>
+        <span id="gps-suggestion-text"></span>
+        <div class="gps-suggestion-actions">
+          <button id="btn-suggest-download" class="btn-primary btn-sm" type="button" data-i18n="download">
+            Download
+          </button>
+          <button id="btn-suggest-dismiss" class="btn-secondary btn-sm" type="button" data-i18n="dismiss">
+            Dismiss
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Right-side compact map controls: Set location + My location (44x44px+) -->
+    <div id="map-controls" aria-label="Map controls">
+      <button
+        id="btn-set-test"
+        class="map-btn map-btn-pin"
+        type="button"
+        aria-pressed="false"
+        aria-label="Set location"
+        data-i18n-aria="set_location"
+      >
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 21s-6-5.3-6-10a6 6 0 1 1 12 0c0 4.7-6 10-6 10z" />
+          <circle cx="12" cy="11" r="2.2" />
+        </svg>
+        <span class="map-btn-label" data-i18n="set_location">Set location</span>
+      </button>
+
+      <button
+        id="btn-my-location"
+        class="map-btn map-btn-locate"
+        type="button"
+        title="My location"
+        aria-label="My location"
+        data-i18n-aria="my_location"
+      >
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M12 2v3M12 19v3M2 12h3M19 12h3" />
+          <circle cx="12" cy="12" r="7" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Bottom Horizontal Card Dock -->
+    <section id="bottom-dock" aria-label="Nearest ATMs dock">
+      <div id="dock-header">
+        <div class="dock-meta">
+          <span id="atm-count" class="dock-count mono-num" data-i18n="finding_atms">Finding ATMs…</span>
+          <div id="search-error" class="search-error-inline" hidden>
+            <span id="search-error-text" data-i18n="search_error_generic">Could not search area.</span>
+            <button id="btn-retry-search" class="btn-retry-inline" type="button" data-i18n="retry">
+              Retry
+            </button>
+          </div>
+        </div>
+        <button id="btn-open-list" class="dock-list-btn" type="button" aria-label="List" data-i18n-aria="list">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="8" y1="6" x2="20" y2="6" />
+            <line x1="8" y1="12" x2="20" y2="12" />
+            <line x1="8" y1="18" x2="20" y2="18" />
+            <circle cx="4" cy="6" r="1" fill="currentColor" stroke="none" />
+            <circle cx="4" cy="12" r="1" fill="currentColor" stroke="none" />
+            <circle cx="4" cy="18" r="1" fill="currentColor" stroke="none" />
+          </svg>
+          <span data-i18n="list">List</span>
+        </button>
+      </div>
+
+      <div id="atm-carousel" class="atm-carousel" role="region" aria-label="Nearest ATMs"></div>
+      <p id="empty-list" class="dock-empty" hidden></p>
+    </section>
+
+    <!-- Scrim backdrop behind open sheets -->
+    <div id="sheet-backdrop" class="sheet-backdrop" hidden></div>
+
+    <!-- Filter Sheet -->
+    <section id="filter-sheet" class="drawer-sheet" hidden role="dialog" aria-modal="true" aria-label="Filters">
+      <div class="sheet-header">
+        <div>
+          <h2 data-i18n="filters_title">Filters</h2>
+          <p class="sheet-subtitle" data-i18n="filters_subtitle">Radius, availability, and bank</p>
+        </div>
+        <button id="btn-close-filters" class="icon-close" type="button" aria-label="Close" data-i18n-aria="close">
+          ×
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="field-group">
+          <div class="field-label" data-i18n="search_radius">Radius</div>
+          <div id="radius-bar" class="radius-grid" role="group" aria-label="Radius">
+            <button class="radius-btn radius-btn-wide is-active" type="button" data-radius="auto" data-i18n="radius_auto">
+              Auto (nearest 15)
+            </button>
+            <button class="radius-btn mono-num" type="button" data-radius="1">1 km</button>
+            <button class="radius-btn mono-num" type="button" data-radius="2">2 km</button>
+            <button class="radius-btn mono-num" type="button" data-radius="5">5 km</button>
+            <button class="radius-btn mono-num" type="button" data-radius="10">10 km</button>
+            <button class="radius-btn mono-num" type="button" data-radius="20">20 km</button>
+          </div>
+        </div>
+
+        <div class="field-group">
+          <div class="field-label" data-i18n="availability">Availability</div>
+          <button id="toggle-24h" class="chip chip-toggle" type="button" aria-pressed="false">
+            <span class="chip-dot" aria-hidden="true"></span>
+            <span data-i18n="only_24h">24/7 only</span>
+          </button>
+        </div>
+
+        <div class="field-group">
+          <div class="field-label" data-i18n="bank">Bank</div>
+          <div id="bank-chips" class="chip-grid"></div>
+        </div>
+      </div>
+
+      <div class="sheet-footer">
+        <button id="btn-reset-filters" class="btn-secondary" type="button" data-i18n="reset">Reset</button>
+        <button id="btn-apply-filters" class="btn-primary" type="button" data-i18n="apply">Apply</button>
+      </div>
+    </section>
+
+    <!-- Full Vertical List Sheet -->
+    <section id="list-sheet" class="drawer-sheet drawer-tall" hidden role="dialog" aria-modal="true" aria-label="Nearest ATMs">
+      <div class="sheet-header">
+        <div>
+          <h2 data-i18n="nearest_atms">Nearest ATMs</h2>
+          <p id="location-status" class="sheet-subtitle" data-i18n="gps_finding">Finding your location…</p>
+        </div>
+        <button id="btn-close-list" class="icon-close" type="button" aria-label="Close" data-i18n-aria="close">
+          ×
+        </button>
+      </div>
+
+      <div class="list-subbar">
+        <span id="list-count" class="dock-count mono-num"></span>
+        <span id="search-note" class="search-note mono-num" hidden></span>
+      </div>
+
+      <div class="drawer-body">
+        <ol id="atm-list"></ol>
+        <button id="btn-show-more" class="btn-secondary btn-full show-more-btn" type="button" hidden>
+          Show more
+        </button>
+        <p id="list-empty-note" class="muted" hidden></p>
+      </div>
+
+      <p class="data-note" data-i18n="data_note">
+        ATM data from OpenStreetMap — may be incomplete or outdated.
+      </p>
+    </section>
+
+    <!-- ATM Detail Sheet -->
+    <section id="detail-view" class="drawer-sheet" hidden role="dialog" aria-modal="true" aria-label="ATM details" aria-live="polite">
+      <div class="sheet-header">
+        <div>
+          <h2 id="detail-name"></h2>
+          <p id="detail-bank" class="sheet-subtitle"></p>
+        </div>
+        <button id="btn-close-detail" class="icon-close" type="button" aria-label="Close" data-i18n-aria="close">
+          ×
+        </button>
+      </div>
+
+      <div class="detail-meta">
+        <span id="detail-distance" class="meta-pill mono-num"></span>
+        <span id="detail-hours" class="meta-pill" hidden></span>
+        <span id="detail-cashin" class="meta-pill meta-pill-accent" data-i18n="cash_in" hidden>Cash-in</span>
+      </div>
+
+      <div class="detail-actions">
+        <button id="btn-route" class="btn-primary" type="button" data-i18n="route">Route</button>
+        <button id="btn-clear-route" class="btn-secondary" type="button" data-i18n="clear_route" hidden>Clear route</button>
+      </div>
+
+      <div id="route-summary" hidden>
+        <div class="route-main">
+          <span id="route-arrow" class="direction-arrow" hidden aria-hidden="true">↑</span>
+          <div>
+            <div id="route-metrics" class="route-metrics mono-num"></div>
+            <div id="route-note" class="route-note"></div>
+          </div>
+        </div>
+      </div>
+
+      <p class="data-note" data-i18n="data_note">
+        ATM data from OpenStreetMap — may be incomplete or outdated.
+      </p>
+    </section>
+
+    <!-- Country Offline Pack Sheet -->
+    <section id="country-view" class="drawer-sheet" hidden role="dialog" aria-modal="true" aria-label="Offline country pack">
+      <div class="sheet-header">
+        <div>
+          <h2 id="country-name"></h2>
+          <p id="country-subtitle" class="sheet-subtitle"></p>
+        </div>
+        <button id="btn-close-country" class="icon-close" type="button" aria-label="Close" data-i18n-aria="close">
+          ×
+        </button>
+      </div>
+
+      <div id="country-qualities" class="quality-list"></div>
+      <p id="country-storage-info" class="muted mono-num"></p>
+
+      <div id="country-progress-wrap" class="progress-wrap" hidden>
+        <div class="progress-track">
+          <div id="country-progress-bar" class="progress-fill" style="width: 0%"></div>
+        </div>
+        <div id="country-progress-text" class="progress-text mono-num">0%</div>
+      </div>
+
+      <div id="country-actions" class="detail-actions"></div>
+
+      <p class="data-note" data-i18n="data_note">
+        ATM data from OpenStreetMap — may be incomplete or outdated.
+      </p>
+    </section>
+
+    <!-- Menu / Tools / Settings / Debug Sheet -->
+    <aside id="debug-panel" class="drawer-sheet" hidden role="dialog" aria-modal="true" aria-label="Menu and tools">
+      <div class="sheet-header">
+        <div>
+          <h2 data-i18n="tools_title">Menu &amp; Tools</h2>
+          <p id="tools-location-status" class="sheet-subtitle" data-i18n="tools_subtitle">GPS, settings &amp; offline utilities</p>
+        </div>
+        <button id="btn-close-debug" class="icon-close" type="button" aria-label="Close" data-i18n-aria="close">
+          ×
+        </button>
+      </div>
+
+      <div class="drawer-body">
+        <div class="tools-grid">
+          <button id="btn-use-gps" class="tool-btn" type="button" data-i18n="use_real_gps">
+            Use real GPS
+          </button>
+          <button id="btn-offline-maps" class="tool-btn" type="button" aria-pressed="false" data-i18n="offline_maps">
+            Offline maps
+          </button>
+          <button id="btn-clear-cache" class="tool-btn tool-btn-span" type="button" data-i18n="clear_atm_cache">
+            Clear ATM cache
+          </button>
+        </div>
+
+        <!-- Settings section: Theme swatches + 3-way Language switcher -->
+        <section class="settings-card" aria-label="Settings">
+          <div class="debug-title" data-i18n="settings_title">Settings</div>
+
+          <div class="field-group">
+            <div class="field-label" data-i18n="theme_label">Theme</div>
+            <div id="theme-switcher" class="theme-grid" role="group" aria-label="Theme">
+              <button class="theme-swatch is-active" type="button" data-theme="swiss" aria-pressed="true">
+                <span class="swatch-dots" aria-hidden="true">
+                  <span style="background:#F7F4EC"></span>
+                  <span style="background:#0F1E36"></span>
+                  <span style="background:#1E6B52"></span>
+                </span>
+                <span data-i18n="theme_swiss">Swiss</span>
+              </button>
+              <button class="theme-swatch" type="button" data-theme="night" aria-pressed="false">
+                <span class="swatch-dots" aria-hidden="true">
+                  <span style="background:#0F1419"></span>
+                  <span style="background:#F3F5F7"></span>
+                  <span style="background:#34D399"></span>
+                </span>
+                <span data-i18n="theme_night">Night</span>
+              </button>
+              <button class="theme-swatch" type="button" data-theme="daylight" aria-pressed="false">
+                <span class="swatch-dots" aria-hidden="true">
+                  <span style="background:#FFFFFF"></span>
+                  <span style="background:#1E3A8A"></span>
+                  <span style="background:#0D9488"></span>
+                </span>
+                <span data-i18n="theme_daylight">Daylight</span>
+              </button>
+              <button class="theme-swatch" type="button" data-theme="sand" aria-pressed="false">
+                <span class="swatch-dots" aria-hidden="true">
+                  <span style="background:#F3EFE6"></span>
+                  <span style="background:#183124"></span>
+                  <span style="background:#C26D3A"></span>
+                </span>
+                <span data-i18n="theme_sand">Sand</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="field-group">
+            <div class="field-label" data-i18n="language_label">Language</div>
+            <div id="lang-switcher" class="lang-segmented" role="group" aria-label="Language">
+              <button class="lang-btn" type="button" data-lang="az" aria-pressed="false">AZ</button>
+              <button class="lang-btn is-active" type="button" data-lang="en" aria-pressed="true">EN</button>
+              <button class="lang-btn" type="button" data-lang="ru" aria-pressed="false">RU</button>
+            </div>
+          </div>
+        </section>
+
+        <div class="debug-card">
+          <div class="debug-title" data-i18n="debug_info">Debug Info</div>
+          <dl class="debug-grid">
+            <dt data-i18n="dbg_mode">Mode</dt>
+            <dd id="dbg-mode" class="mono-num">—</dd>
+            <dt data-i18n="dbg_ref">Reference</dt>
+            <dd id="dbg-ref" class="mono-num">—</dd>
+            <dt data-i18n="dbg_radius">Radius</dt>
+            <dd id="dbg-radius" class="mono-num">—</dd>
+            <dt data-i18n="dbg_total">Loaded ATMs</dt>
+            <dd id="dbg-total" class="mono-num">—</dd>
+            <dt data-i18n="dbg_inside">Inside radius</dt>
+            <dd id="dbg-inside" class="mono-num">—</dd>
+            <dt data-i18n="dbg_tiles">Tiles loaded</dt>
+            <dd id="dbg-tiles" class="mono-num">—</dd>
+            <dt data-i18n="dbg_ms">Load time</dt>
+            <dd id="dbg-ms" class="mono-num">—</dd>
+            <dt data-i18n="dbg_source">Source</dt>
+            <dd id="dbg-source" class="mono-num">—</dd>
+          </dl>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Offline Maps Drawer -->
+    <aside id="offline-panel" class="drawer-sheet drawer-tall" hidden role="dialog" aria-modal="true" aria-label="Offline maps">
+      <div class="sheet-header">
+        <div>
+          <h2 data-i18n="offline_maps">Offline maps</h2>
+          <p class="sheet-subtitle" data-i18n="offline_subtitle">Country basemaps &amp; ATM bundles</p>
+        </div>
+        <button id="btn-close-offline" class="icon-close" type="button" aria-label="Close" data-i18n-aria="close">
+          ×
+        </button>
+      </div>
+
+      <p id="offline-cap-warning" class="offline-warning" data-i18n="offline_needs_https" hidden>
+        Offline packs need HTTPS or localhost
+      </p>
+
+      <div class="offline-toolbar">
+        <button
+          id="btn-toggle-overlay"
+          class="tool-btn is-active"
+          type="button"
+          aria-pressed="true"
+          data-i18n="world_overlay_on"
+        >
+          World overlay: ON
+        </button>
+      </div>
+
+      <div id="storage-meter" class="storage-meter">
+        <div id="storage-used-text" class="storage-text mono-num" data-i18n="storage_checking">Storage: checking…</div>
+        <div class="progress-track">
+          <div id="storage-bar-fill" class="progress-fill" style="width: 0%"></div>
+        </div>
+      </div>
+
+      <input
+        id="offline-search"
+        class="offline-search"
+        type="search"
+        placeholder="Search countries…"
+        data-i18n-placeholder="search_countries"
+        aria-label="Search countries"
+        data-i18n-aria="search_countries"
+      />
+
+      <ul id="offline-country-list" class="offline-country-list"></ul>
+
+      <button id="btn-delete-all" class="btn-danger btn-full" type="button" data-i18n="delete_all" hidden>
+        Delete all
+      </button>
+    </aside>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
